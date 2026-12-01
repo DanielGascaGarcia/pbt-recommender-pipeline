@@ -103,6 +103,7 @@ METRICS = [
     "S.CurveAgreement.py",
     "S.TrimmingEffect.py",
     "S.PowerAnalysisTest.py",        # planned paired t test
+    "S.SensitivityClosedLoop.py",    # planned test without the closed-loop participants
     "G.Figures.py",                  # figures of the article
     "G.CurveCheck.py",               # per-participant checks
     "G.ScenarioPlot.py",

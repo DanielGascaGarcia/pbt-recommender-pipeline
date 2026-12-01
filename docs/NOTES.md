@@ -203,6 +203,9 @@ simulations kept in the earlier layout (inside `InSilico/simulations/`).
   than 3 participants, as in the demo, only the SDs are reported). It also
   writes the descriptive statistics of the variables of the test
   (`PowerTestDescriptives.csv`) for the data appendix of the thesis.
+- `S.SensitivityClosedLoop.py` — the planned test without the four T1D‑UOM
+  participants who used hybrid closed‑loop systems during the period analysed
+  (2301, 2307, 2308 and 2309), quoted in the Discussion.
 - `G.Figures.py` — the figures of the manuscript, sized to be legible at the
   width at which they are printed; both days share the same axis limits.
 - `G.CurveCheck.py` — per participant, the reconstructed and simulated curves

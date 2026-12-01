@@ -211,7 +211,7 @@ list is in [`docs/NOTES.md`](docs/NOTES.md).
 - **data** — `S.GetZenodoData.py` → `S.ConvertClinicalData.py` → `S.CleanRawData.py`
 - **InVivo** — `17.RunAllZenodo.py` (steps 0–13, reference curve, evaluation days) → `S.BasalMatching.py`
 - **InSilico** — `17.ScriptforTestoPy-mgipsimForEGPTest.py` (steps 0–15 on the simulated day, then `S.BuildMealScenarios.py`)
-- **metrics** — `S.SyncSimulatorResults.py` → `S.CollectScenarioResults.py` → descriptive tables (`S.MealCoverage.py`, `S.InputDescriptives.py`, `S.CurveAgreement.py`, `S.TrimmingEffect.py`) → `S.PowerAnalysisTest.py` → figures (`G.Figures.py`, `G.CurveCheck.py`, `G.ScenarioPlot.py`, `G.TrimmingEffect.py`)
+- **metrics** — `S.SyncSimulatorResults.py` → `S.CollectScenarioResults.py` → descriptive tables (`S.MealCoverage.py`, `S.InputDescriptives.py`, `S.CurveAgreement.py`, `S.TrimmingEffect.py`) → `S.PowerAnalysisTest.py` → `S.SensitivityClosedLoop.py` → figures (`G.Figures.py`, `G.CurveCheck.py`, `G.ScenarioPlot.py`, `G.TrimmingEffect.py`)
 
 ---
 
@@ -234,6 +234,7 @@ The recommended basal profile of each participant is written by InSilico step
 - **`metrics/tables/Table5_Safety.csv`** — bias, hours within ±15%, lower‑variability hours, TIR and ΔInsulin (Table 5).
 - **`metrics/tables/metrics_by_participant.csv`** — all metrics, one row per participant and day.
 - **`metrics/tables/PowerAnalysisTest.csv`** — the planned one‑tailed paired *t* test on the SD, per day.
+- **`metrics/tables/SensitivityClosedLoop.csv`** — the same test without the four participants who used hybrid closed‑loop systems, quoted in the Discussion.
 - **`metrics/tables/CurveAgreement_summary.csv`, `CurveAgreement_by_participant.csv`** — agreement between the reconstructed and simulated curves (criterion of the manual step).
 - **`metrics/tables/MealCoverage_*.csv`** — meal coverage, quoted in Methods and Limitations.
 - **`metrics/tables/TrimmingEffect_summary.csv`** — effect of the trimming on the guide curve, quoted in Methods.

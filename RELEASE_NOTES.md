@@ -73,6 +73,9 @@ Compared with v1.0.2:
 - `metrics/S.PowerAnalysisTest.py`: the one‑tailed paired t test of the power
   analysis on the SD before and after, per day, with its 95% CI, observed dz,
   Shapiro–Wilk, Wilcoxon and Bonferroni checks.
+- `metrics/S.SensitivityClosedLoop.py`: the same test without the four
+  T1D‑UOM participants who used hybrid closed‑loop systems during the period
+  analysed (2301, 2307, 2308 and 2309), quoted in the Discussion.
 - `metrics/G.TrimmedHoursCheck.py`: checks that the trimmed hours match those
   of the guide construction.
 - `metrics/S.InputDescriptives.py`: CGM coverage of the analysis days per
@@ -110,7 +113,7 @@ Compared with v1.0.2:
 Every module starts from a clean state. A full run (`data`, `invivo`,
 `insilico`, `metrics`) reproduces the tables of the manuscript; two runs give
 identical tables. A run from a fresh clone, in a new environment, reproduced
-all 57 tables of `results/`.
+all 58 tables of `results/`.
 
 Py‑mgipsim version used for the results: commit `b985f8c` (25 February 2026),
 pinned in the README; its virtual‑patient files give the daily basal used for
