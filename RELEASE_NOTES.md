@@ -104,6 +104,9 @@ Compared with v1.0.2:
   there, together with the locations of the simulator runs and the working
   simulations (`simulator_runs_root`, `sims_root`), which every module uses.
 
+- README: the clinical participants (Mann01–Mann12 in the files) are
+  labelled Man01–Man12 in the tables of the manuscript.
+
 - Code documentation: every script has a header in the format of the papers 1
   and 2 packages (what it does, inputs, outputs, notes, usage) and comments in
   English.
