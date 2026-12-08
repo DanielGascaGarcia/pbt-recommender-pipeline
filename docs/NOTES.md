@@ -74,7 +74,7 @@ day only if that day is an analysis day; after a gap in the record, or on the
 last analysis day, the window ends at midnight.
 
 **Daily basal and matching.** The daily basal of a participant is the median of
-its daily totals of delivered basal insulin, each obtained by integrating the
+its daily totals of recorded basal insulin, each obtained by integrating the
 basal rate over the day (each reading holds until the next one), or by adding
 the doses for long‑acting insulin. The participant is matched to the virtual
 patient whose basal rate × 24 is closest. The basal records are used only for
